@@ -1,0 +1,28 @@
+{
+  "source_log": "validation/samples/openvoice_bootstrap_sample_render_log.json",
+  "engine": "F5-TTS",
+  "model": "F5TTS_v1_Base",
+  "device": "mps",
+  "nfe_step": 32,
+  "reference_strategy": "derived local bootstrap reference; raw source reference unavailable in checkout",
+  "global_time_scale_factor": 1.0,
+  "scale_factor": 1.0,
+  "model_fix_duration_seconds": 19.7,
+  "trim_start_seconds": 0.0,
+  "target_duration_seconds": 10.2,
+  "output_audio": "renders/samples/openvoice_bootstrap_sample.m4a",
+  "transcript": "validation/samples/openvoice_bootstrap_sample_transcript.txt",
+  "segments": [
+    {
+      "role": "sample",
+      "text": "一家快撑不下去的小店，转身变成校门口的小吃店。打动人的不是套路，而是老板娘的真诚。",
+      "speed": 1.0,
+      "break_after_ms": 0,
+      "index": 1,
+      "char_count": 37,
+      "target_start_seconds": 0.0,
+      "target_next_start_seconds": 10.2,
+      "target_duration_with_break": 10.2
+    }
+  ]
+}

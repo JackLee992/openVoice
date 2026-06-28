@@ -1,0 +1,37 @@
+{
+  "version": "openvoice_bootstrap_sample",
+  "target_duration_seconds": "9-11",
+  "reason": "short sample generated with model-time duration control instead of post-render global time compression",
+  "forbidden_reference_terms": [
+    "丝滑",
+    "似化",
+    "四华",
+    "移车",
+    "手機",
+    "手机",
+    "机器人",
+    "停车",
+    "汽车",
+    "挪车",
+    "地砖",
+    "车胎",
+    "不贵",
+    "价格也不贵",
+    "就靠一招",
+    "傻真诚"
+  ],
+  "reference_audio": "local-only derived reference: tmp/openvoice_sample/reference.wav",
+  "reference_text": "敢信吗？一个生意惨到倒闭的鞋店，爆改成小吃店。干了抖音上亿流量，几万人在线，看老板娘数钱，被无数人称为白月光！就靠一招：傻真诚！",
+  "segments": [
+    {
+      "role": "sample",
+      "text": "一家快撑不下去的小店，转身变成校门口的小吃店。打动人的不是套路，而是老板娘的真诚。",
+      "speed": 1.0,
+      "break_after_ms": 0,
+      "index": 1,
+      "char_count": 37,
+      "fix_duration_seconds": 19.7,
+      "trim_start_seconds": 0.0
+    }
+  ]
+}

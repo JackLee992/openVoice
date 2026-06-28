@@ -1,0 +1,134 @@
+{
+  "version": "openview_intro_ssml_v3_speed125_cta110",
+  "target_duration_seconds": "58-74",
+  "reason": "OpenView introduction approved by user, rendered with segmented F5-TTS speed control, slower CTA, and no global time compression",
+  "forbidden_reference_terms": [
+    "鞋店",
+    "小店",
+    "小吃店",
+    "校门口",
+    "老板娘",
+    "真诚",
+    "套路",
+    "丝滑",
+    "似化",
+    "四华",
+    "移车",
+    "手机",
+    "机器人",
+    "停车",
+    "汽车",
+    "挪车",
+    "地砖",
+    "车胎",
+    "不贵"
+  ],
+  "reference_audio": "local-only bootstrap sample: tmp/openview_intro/ref_openview_bootstrap.wav",
+  "reference_text": "一家快撑不下去的小店，转身变成校门口的小吃店。打动人的不是套路，而是老板娘的真诚。",
+  "segments": [
+    {
+      "role": "hook",
+      "text": "敢信吗？以前拆一个视频，可能要反复看三五遍。",
+      "speed": 1.25,
+      "break_after_ms": 480,
+      "index": 1,
+      "char_count": 19
+    },
+    {
+      "role": "pain",
+      "text": "哪里是爆点，哪里该切片，哪里适合做标题，哪里能改成口播文案，全靠人一点点扒。",
+      "speed": 1.25,
+      "break_after_ms": 420,
+      "index": 2,
+      "char_count": 33
+    },
+    {
+      "role": "turn",
+      "text": "但现在，有个工具叫 OpenView。你把视频丢进去，它能直接帮你看懂整条内容。",
+      "speed": 1.25,
+      "break_after_ms": 460,
+      "index": 3,
+      "char_count": 35
+    },
+    {
+      "role": "feature_summary",
+      "text": "先转文字，再提重点。谁在说什么，哪几段最有信息量，哪一句最适合当开头，它都能给你拆出来。",
+      "speed": 1.25,
+      "break_after_ms": 420,
+      "index": 4,
+      "char_count": 38
+    },
+    {
+      "role": "feature_repurpose",
+      "text": "更狠的是，它不只是总结。它还能帮你找传播点，提炼结构，改成短视频脚本。",
+      "speed": 1.25,
+      "break_after_ms": 420,
+      "index": 5,
+      "char_count": 30
+    },
+    {
+      "role": "feature_assets",
+      "text": "标题、字幕、分镜、二创方向，也能一起整理出来。",
+      "speed": 1.25,
+      "break_after_ms": 520,
+      "index": 6,
+      "char_count": 18
+    },
+    {
+      "role": "contrast",
+      "text": "以前做视频，是人盯着素材熬。现在是 OpenView 先帮你把素材看一遍。",
+      "speed": 1.25,
+      "break_after_ms": 500,
+      "index": 7,
+      "char_count": 32
+    },
+    {
+      "role": "audience",
+      "text": "你要做账号，要拆爆款，要复盘竞品，或者只是想快速看懂一个长视频，都不用从零开始硬啃。",
+      "speed": 1.25,
+      "break_after_ms": 460,
+      "index": 8,
+      "char_count": 37
+    },
+    {
+      "role": "value_1",
+      "text": "说白了，OpenView 解决的不是看视频这件事。",
+      "speed": 1.25,
+      "break_after_ms": 360,
+      "index": 9,
+      "char_count": 22
+    },
+    {
+      "role": "value_2",
+      "text": "它解决的是，怎么把一个视频，变成你能马上用的内容资产。",
+      "speed": 1.25,
+      "break_after_ms": 520,
+      "index": 10,
+      "char_count": 24
+    },
+    {
+      "role": "closing_1",
+      "text": "真正厉害的工具，不是替你创作。",
+      "speed": 1.1,
+      "break_after_ms": 360,
+      "index": 11,
+      "char_count": 13
+    },
+    {
+      "role": "closing_2",
+      "text": "而是帮你更快看见，内容里最值钱的那一部分。",
+      "speed": 1.1,
+      "break_after_ms": 620,
+      "index": 12,
+      "char_count": 19
+    },
+    {
+      "role": "cta",
+      "text": "关注李叨叨，每天一个爆品狠招。",
+      "speed": 1.1,
+      "break_after_ms": 0,
+      "index": 13,
+      "char_count": 13
+    }
+  ]
+}

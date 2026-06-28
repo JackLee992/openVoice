@@ -1,0 +1,66 @@
+{
+  "project": {
+    "name": "openvoice-reference-voice-read",
+    "owner": "",
+    "created_at": "",
+    "notes": ""
+  },
+  "voice_rights": {
+    "status": "owned_or_explicit_consent",
+    "speaker_public_name": "",
+    "consent_record": "local-only path or note",
+    "allowed_use": [
+      "short-video narration"
+    ],
+    "expires_at": "",
+    "publish_surfaces": []
+  },
+  "reference_set": [
+    {
+      "id": "ref_01",
+      "audio": "local-only/path/to/reference.wav",
+      "text": "local-only/path/to/reference.txt",
+      "duration_seconds": null,
+      "language": "zh",
+      "style": "short-video narration",
+      "quality_notes": "dry speech, no music, no overlap"
+    }
+  ],
+  "model": {
+    "engine": "F5-TTS",
+    "model": "F5TTS_v1_Base",
+    "checkpoint": "",
+    "device": "mps",
+    "nfe_step": 16,
+    "seed": null
+  },
+  "script_plan": {
+    "path": "openview_script_ssml_v3.json",
+    "target_duration_seconds": "58-74",
+    "forbidden_reference_terms": []
+  },
+  "post_processing": {
+    "high_pass_hz": 75,
+    "low_pass_hz": 8200,
+    "loudness_target_lufs": -16,
+    "true_peak_db": -1.5,
+    "max_global_time_scale_range": [
+      0.85,
+      1.15
+    ]
+  },
+  "outputs": {
+    "audio": "renders/openview_intro_voice_v3.m4a",
+    "video": "",
+    "render_log": "openview_render_log_v3.json",
+    "transcript": "validation/openview_intro_voice_v3_transcript.txt",
+    "qc_report": "validation/openview_intro_voice_v3_qc_report.md"
+  },
+  "review": {
+    "human_similarity_score_1_to_5": null,
+    "human_naturalness_score_1_to_5": null,
+    "speaker_similarity_report": "optional local-only path",
+    "approved_by": "",
+    "approved_at": ""
+  }
+}

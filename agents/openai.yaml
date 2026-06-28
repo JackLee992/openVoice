@@ -1,0 +1,6 @@
+interface:
+  display_name: "openVoice"
+  short_description: "Reference-voice narration with QC gates"
+  default_prompt: "Use $openvoice to generate and QC a Chinese reference-voice narration sample."
+policy:
+  allow_implicit_invocation: true

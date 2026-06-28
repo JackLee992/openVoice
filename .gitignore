@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local media sources and intermediate audio are not published.
+assets/
+tmp/
+
+# Keep only reviewed demo artifacts in git.
+renders/*
+!renders/openview_intro_voice_v3.m4a
+!renders/samples/
+renders/samples/*
+!renders/samples/openvoice_bootstrap_sample.m4a
